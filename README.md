@@ -13,6 +13,7 @@ Building Python automation tools · Learning AI agents & RAG · Building in publ
 ---
 
 ## Currently Building
+- **[AI-CAM](https://github.com/ahgv34/AI-CAM)** — real-time anime webcam effects for video calls (Python, OpenCV, MediaPipe + Brave/Chrome extension), 1080p, 100% local, no OBS.
 - **forgeathon.py** — a batch PDF/DOCX automation utility (PyMuPDF + python-docx). Repo coming up next.
 - A tool-using AI assistant in Python, then an agentic RAG over my own college notes.
 
@@ -37,3 +38,4 @@ Building Python automation tools · Learning AI agents & RAG · Building in publ
 Open to AI/ML and Python internships.
 
 </div>
+
